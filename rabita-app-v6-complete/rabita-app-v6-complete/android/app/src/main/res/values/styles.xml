@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="Theme.AppCompat.Light.DarkActionBar">
+        <item name="colorPrimary">#3D0B12</item>
+        <item name="colorPrimaryDark">#3D0B12</item>
+        <item name="colorAccent">#C9A227</item>
+    </style>
+</resources>
